@@ -1,4 +1,4 @@
-\# Project Fingertip
+# Project Fingertip
 
 
 
@@ -8,7 +8,7 @@ Teaching a low-cost SO-101 robot arm to see, feel and act.
 
 
 
-\- Period: 2026.12 - 2028.12
+- Period: 2026.12 - 2028.12
 
-\- Hugging Face: https://huggingface.co/Jun6611
+- Hugging Face: https://huggingface.co/Jun6611
 
